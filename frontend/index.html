@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediCloud</title>
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="MediCloud - A comprehensive pharmacy management system."
+    />
+
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="MediCloud" />
+    <meta
+      property="og:description"
+      content="A comprehensive pharmacy management system."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/pill.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="./public/pill.jpg" />
+  </head>
+
+  <body>
+    <script>
+      (function () {
+        const theme = localStorage.getItem("theme");
+        const prefersDark = window.matchMedia(
+          "(prefers-color-scheme: dark)"
+        ).matches;
+        if (theme === "dark" || (!theme && prefersDark)) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+
+    <div id="root"></div>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
